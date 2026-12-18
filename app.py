@@ -90,7 +90,8 @@ def style(fig, height=420):
         template="plotly_white", height=height,
         margin=dict(l=10, r=10, t=60, b=10),
         font=dict(size=14), title_font=dict(size=17),
-        hoverlabel=dict(bgcolor="black", font_size=14,),
+        hoverlabel=dict(bgcolor="white", bordercolor="#c8c8c8",
+        font=dict(color="#191919", size=14)),
         barcornerradius=4,
     )
     fig.update_xaxes(showgrid=False)
